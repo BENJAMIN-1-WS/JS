@@ -2,7 +2,7 @@
 
 # Trivia · JavaScript
 
-![JavaScript](https://img.shields.io/badge/JavaScript-725700?style=flat-square) ![Jquery](https://img.shields.io/badge/Jquery-343F50?style=flat-square) ![Bootstrap](https://img.shields.io/badge/Bootstrap-485767?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-725700?style=flat-square) ![jQuery](https://img.shields.io/badge/jQuery-343F50?style=flat-square) ![Bootstrap](https://img.shields.io/badge/Bootstrap-485767?style=flat-square)
 
 **A browser quiz with selectable categories, three difficulty levels and a choice of multiple-choice or true-or-false questions.**
 
